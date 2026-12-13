@@ -6,6 +6,8 @@
 ICAI, Universidad Pontificia Comillas · 2025–2026 · [Full thesis (PDF, Spanish)](thesis.pdf)  
 Author: **Xabier Albizu Arias** · Advisors: Simón Rodríguez Santana, Jaime Pizarroso Gonzalo
 
+📄 This work led to a peer-reviewed paper (Q1): https://doi.org/10.1016/j.palaeo.2026.114119
+
 ---
 
 ## Overview
